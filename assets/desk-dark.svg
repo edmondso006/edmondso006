@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="276" height="116" viewBox="0 0 276 116" role="img" aria-label="Desk &amp; Tools: MacBook Pro M1 Max 64GB, Logitech MX Master, LazyVim, Ghostty">
+  <title>Desk &amp; Tools</title>
+  <style>
+    .bg { fill: #1c1f24; stroke: #343a44; stroke-width: 1; }
+    .div { stroke: #2a2f38; stroke-width: 1; }
+    .hdr { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 9px; font-weight: 700; fill: #3ea8a3; letter-spacing: 0.08em; }
+    .os { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 9.5px; fill: #98a0aa; }
+    .lbl { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 8px; font-weight: 600; fill: #98a0aa; letter-spacing: 0.07em; }
+    .val { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 600; fill: #eef0f3; }
+  </style>
+  <rect class="bg" x="0.5" y="0.5" width="275" height="115" rx="10"/>
+  <text class="hdr" x="16" y="23">DESK &amp; TOOLS</text>
+  <text class="os" x="260" y="23" text-anchor="end">macOS</text>
+  <line class="div" x1="16" y1="32" x2="260" y2="32"/>
+
+  <text class="lbl" x="16" y="49">MACHINE</text>
+  <text class="val" x="16" y="65">M1 Max · 64 GB</text>
+
+  <text class="lbl" x="150" y="49">MOUSE</text>
+  <text class="val" x="150" y="65">MX Master</text>
+
+  <text class="lbl" x="16" y="87">EDITOR</text>
+  <text class="val" x="16" y="103">LazyVim</text>
+
+  <text class="lbl" x="150" y="87">TERMINAL</text>
+  <text class="val" x="150" y="103">Ghostty</text>
+</svg>

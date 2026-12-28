@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="272" height="132" viewBox="0 0 272 132" role="img" aria-label="Reverie.fm: Offline-first location-based music journal for Apple Music.">
+  <title>Reverie.fm</title>
+  <style>
+    .bg { fill: #faf8f3; stroke: #d5cebc; stroke-width: 1; }
+    .title { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 14.5px; font-weight: 700; fill: #262421; letter-spacing: -0.02em; }
+    .arrow { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12px; fill: #b85d6f; font-weight: 600; }
+    .desc { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 11.5px; fill: #645f55; }
+    .div { stroke: #dcd5c4; stroke-width: 1; }
+    .stack { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10px; fill: #847e72; font-weight: 500; }
+  </style>
+  <rect class="bg" x="0.5" y="0.5" width="271" height="131" rx="10"/>
+  <rect x="16" y="15" width="26" height="26" rx="7" fill="#f3e2e6"/>
+  <path d="M29 35.5 C29 35.5 23.5 31.2 23.5 27.2 C23.5 24.2 26 22 29 22 C32 22 34.5 24.2 34.5 27.2 C34.5 31.2 29 35.5 29 35.5 Z" fill="none" stroke="#b85d6f" stroke-width="1.5" stroke-linejoin="round"/><circle cx="29" cy="27.2" r="2" fill="#b85d6f"/>
+  <text class="arrow" x="256" y="31" text-anchor="end">↗</text>
+  <text class="title" x="16" y="61">Reverie.fm</text>
+  <text class="desc" x="16" y="79">Offline-first location-based</text>
+  <text class="desc" x="16" y="94">music journal for Apple Music.</text>
+  <line class="div" x1="16" y1="106" x2="256" y2="106"/>
+  <circle cx="20" cy="118.5" r="3" fill="#b85d6f"/>
+  <text class="stack" x="29" y="122">Swift · SwiftUI · iOS</text>
+</svg>
