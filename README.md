@@ -1,8 +1,8 @@
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/ghostty-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/ghostty-light.svg">
-    <img alt="ghostty — jeff@cleveland: ~" src="assets/ghostty-dark.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ghostty-skyline-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/ghostty-skyline-light.svg">
+    <img alt="ghostty — jeff@cleveland: ~" src="assets/ghostty-skyline-dark.svg" width="100%">
   </picture>
 </p>
 
