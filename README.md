@@ -23,7 +23,22 @@
 ### Uses
 
 <p align="center">
-  <a href="https://getkeebs.com/builder?board=keychron-q8&amp;switch=gateron-smoothie&amp;keycap=keychron-osa-pbt-full-set&amp;layout=65&amp;title=Daily%20Driver"><picture><source media="(prefers-color-scheme: dark)" srcset="https://getkeebs.com/embed/build.svg?board=keychron-q8&amp;switch=gateron-smoothie&amp;keycap=keychron-osa-pbt-full-set&amp;layout=65&amp;title=Daily%20Driver&amp;theme=dolch"><source media="(prefers-color-scheme: light)" srcset="https://getkeebs.com/embed/build.svg?board=keychron-q8&amp;switch=gateron-smoothie&amp;keycap=keychron-osa-pbt-full-set&amp;layout=65&amp;title=Daily%20Driver&amp;theme=9009"><img alt="Daily Driver: Keychron Q8, Gateron Smoothie, Keychron Double-Shot PBT OSA — getkeebs.com" src="https://getkeebs.com/embed/build.svg?board=keychron-q8&amp;switch=gateron-smoothie&amp;keycap=keychron-osa-pbt-full-set&amp;layout=65&amp;title=Daily%20Driver&amp;theme=dolch" width="65.4%"></picture></a>&nbsp;&nbsp;&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/desk-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/desk-light.svg"><img alt="Desk &amp; Tools: MacBook Pro M1 Max 64GB, Logitech MX Master, LazyVim, Ghostty" src="assets/desk-dark.svg" width="32.2%"></picture>
+  <a href="https://getkeebs.com/builder?board=keychron-q8&amp;switch=gateron-smoothie&amp;keycap=keychron-osa-pbt-full-set&amp;layout=65&amp;title=Daily%20Driver">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://getkeebs.com/embed/build.svg?board=keychron-q8&amp;switch=gateron-smoothie&amp;keycap=keychron-osa-pbt-full-set&amp;layout=65&amp;title=Daily%20Driver&amp;theme=dolch">
+      <source media="(prefers-color-scheme: light)" srcset="https://getkeebs.com/embed/build.svg?board=keychron-q8&amp;switch=gateron-smoothie&amp;keycap=keychron-osa-pbt-full-set&amp;layout=65&amp;title=Daily%20Driver&amp;theme=9009">
+      <img alt="Daily Driver: Keychron Q8, Gateron Smoothie, Keychron Double-Shot PBT OSA — getkeebs.com" src="https://getkeebs.com/embed/build.svg?board=keychron-q8&amp;switch=gateron-smoothie&amp;keycap=keychron-osa-pbt-full-set&amp;layout=65&amp;title=Daily%20Driver&amp;theme=dolch" width="560">
+    </picture>
+  </a>
+  <br>
+  <sub>Want a keyboard widget like this for your GitHub profile or website? <a href="https://getkeebs.com/builder#embed-studio"><strong>Create &amp; embed yours on GetKeebs →</strong></a></sub>
+</p>
+
+<p align="center">
+  <strong>Machine</strong> <code>M1 Max · 64 GB</code> &nbsp;·&nbsp;
+  <strong>Mouse</strong> <code>MX Master</code> &nbsp;·&nbsp;
+  <strong>Editor</strong> <code>LazyVim</code> &nbsp;·&nbsp;
+  <strong>Terminal</strong> <code>Ghostty</code>
 </p>
 
 <p align="center">
